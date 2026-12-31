@@ -1,0 +1,36 @@
+{
+  "orcid": "0000-0003-3812-3164",
+  "approved_pmids": [
+    "41830688",
+    "42298346",
+    "35346498",
+    "42967219",
+    "42385336",
+    "35666509"
+  ],
+  "approved_dois": [
+    "10.1200/jco.2026.44.16_suppl.1673",
+    "10.1001/jamapediatrics.2022.1749"
+  ],
+  "excluded_pmids": [],
+  "excluded_dois": [],
+  "affiliation_patterns": [
+    "mayo clinic",
+    "anhui medical university",
+    "university of minnesota",
+    "heidelberg university",
+    "saint joseph",
+    "st. joseph",
+    "amita health"
+  ],
+  "collaborators": [
+    "li liu",
+    "qiyang pan",
+    "elizabeth h lees",
+    "abigail fickel"
+  ],
+  "type_overrides": {
+    "10.1200/jco.2026.44.16_suppl.1673": "conference",
+    "10.6004/jnccn.2025.7465": "conference"
+  }
+}

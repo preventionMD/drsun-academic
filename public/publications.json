@@ -1,21 +1,21 @@
 {
   "schema": 1,
   "orcid": "0000-0003-3812-3164",
-  "last_attempt": "2026-12-31T21:41:16+00:00",
-  "last_success": "2026-12-31T21:41:16+00:00",
+  "last_attempt": "2027-01-01T10:58:28+00:00",
+  "last_success": "2027-01-01T10:58:28+00:00",
   "sources": {
     "ORCID": {
       "status": "ok",
-      "last_success": "2026-12-31T21:41:16+00:00",
+      "last_success": "2027-01-01T10:58:28+00:00",
       "records": 232
     },
     "Crossref": {
-      "last_success": "2026-12-31T21:41:16+00:00",
+      "last_success": "2027-01-01T10:58:28+00:00",
       "status": "ok",
       "records": 65
     },
     "PubMed": {
-      "last_success": "2026-12-31T21:41:16+00:00",
+      "last_success": "2027-01-01T10:58:28+00:00",
       "status": "ok",
       "records": 130
     }
@@ -567,7 +567,7 @@
         "Scott Lowe",
         "Yehuan Sun"
       ],
-      "crossref_citations": 95
+      "crossref_citations": 96
     },
     {
       "title": "Does viral inoculum play a role in disease severity in COVID-19?",
